@@ -1,0 +1,6 @@
+{
+  "name": "PetroCore Digital Twin",
+  "description": "A fully interactive, live dynamic, photorealistic 3D visualization of a complete petroleum refinery workflow showing all 21 processing units fully connected to each other with animated live flow streams and real-time process data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
